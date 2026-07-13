@@ -1,4 +1,14 @@
-package main
+package MaxBot
+
+import (
+	"log"
+)
+
+func myf() {
+	log.Println("Hello-бот на Go запущен! 🚀")
+}
+
+/* package main
 
 import (
 	"log"
@@ -34,4 +44,4 @@ func main() {
 	// Запускаем бота
 	log.Println("Hello-бот на Go запущен! 🚀")
 	log.Fatal(bot.Start())
-}
+} */
